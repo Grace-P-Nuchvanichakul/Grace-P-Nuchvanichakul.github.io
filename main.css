@@ -1,0 +1,103 @@
+html {
+    font-family: 'Source Sans 3', 'Source Sans Pro', sans-serif;
+    font-size: larger;
+    font-weight: 300;
+}
+
+body {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #1565c0;
+}
+
+a:hover {
+    color: #217ee7;
+    text-decoration: underline;
+}
+
+strong {
+    font-weight: 600;
+}
+
+#content {
+    box-sizing: border-box;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 56px 24px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+h1 {
+    margin: 0.6em 0 0;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+h2 {
+    margin: 2em 0 0.8em;
+    font-weight: 600;
+}
+
+.nickname {
+    margin-top: 0.3em;
+}
+
+.role {
+    font-weight: 600;
+}
+
+.avatar {
+    border-radius: 50%;
+    width: 170px;
+    height: 170px;
+}
+
+.icons {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 36px;
+    margin: 1.8em auto;
+}
+
+.icons a {
+    display: block;
+    color: black;
+}
+
+.icons a:hover {
+    color: #1565c0;
+}
+
+.icons svg {
+    display: block;
+    width: 36px;
+    height: 36px;
+    fill: currentColor;
+}
+
+.publications {
+    list-style-type: none;
+    padding: 0;
+    text-align: left;
+}
+
+.publications li {
+    margin-bottom: 1.3em;
+    line-height: 1.45;
+}
+
+.publications .title {
+    font-weight: 600;
+}
+
+.publications .authors,
+.publications .venue {
+    display: block;
+    font-size: 0.9em;
+}
